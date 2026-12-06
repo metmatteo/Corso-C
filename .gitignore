@@ -1,1 +1,17 @@
-# Ignora gli eseguibili compilati (senza estensione)
+# I file eseguibili non verranno caricati
+
+# File eseguibili compilati
+*.exe
+*.out
+a.out
+
+# File oggetto e librerie compilate
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Cartelle di compilazione
+build/
