@@ -1,4 +1,8 @@
+
 # I file eseguibili non verranno caricati
+
+/01-Basi/Hello World
+/01-Basi/areaRettangolo
 
 # File eseguibili compilati
 *.exe
