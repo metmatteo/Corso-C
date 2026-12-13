@@ -1,8 +1,9 @@
-
 # I file eseguibili non verranno caricati
 
-/01-Basi/Hello World
-/01-Basi/areaRettangolo
+# Ignora i file senza estensione (eseguibili compilati)
+**/*
+!**/
+!**/*.*
 
 # File eseguibili compilati
 *.exe
