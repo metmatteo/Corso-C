@@ -47,8 +47,8 @@ int main(int argc, char const *argv[])
 	  	- Incremento postfisso a++:
 	  		esegue l'istruzione nella quale compare il valore e poi
 	  		incrementa di 1 il valore finale
-	  	- Negazione (Cambio di segno)*
-	  > Divisione per zero non consentita (x = 7/0;)/
+	  	- Negazione (Cambio di segno)
+	  > Divisione per zero non consentita (x = 7/0;)*/
 
 	/*Tipo CHAR
 	  > Numeri interi nell'intrvallo [-128,127];
@@ -91,8 +91,9 @@ int main(int argc, char const *argv[])
 			- tali conversioni portano ad una perdita di precisione (si infroma che il compilatore della possibilità);
 			- sintassi (tipo)espressione */
 	float reale = 35.456;
-	int intero = (int)reale
+	int intero = (int)reale;
 	printf("Il numero %d era un valore float.\n", intero);
+	printf("Originariamento era %f.\n", reale);
 
 	/*vedi esercizi media, vedi un programma con conversioni esplicita ed uno con implicita*/
 	/*fai altri esercizi*/
